@@ -1,0 +1,6 @@
+models/
+__pycache__/
+*.pkl
+*.pyc
+logs/
+.DS_Store
